@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "1.0.11",
-  "apkUrl": "https://github.com/zyeemzia/bdmilwx-distr/releases/download/v1.0.11/bdmw.apk",
-  "changeLog": "BD MIL WX 1.0.11\n\n• NEW Weather alerts: thunderstorm, heavy rain, strong gusts, heat stress and low visibility (IFR/LIFR) for the next 3 hours, even with the app closed; your own limits, quiet at night\n• NEW Home-screen widgets: Now, Tactical (METAR, QNH, density altitude) and Command (full stats, next 6 hours, BAF outlook, cyclone signal, shortcuts)\n• NEW GPS shows the real place name, anywhere in the world\n• NEW Search any city, town or village worldwide, or type coordinates; save favourite places\n• Places abroad show their own local time\n• New light and dark splash screens\n• Layout: info card and buttons no longer cover content; they hide while you scroll\n• In-app updates: a notification when a new version is out, then download and install inside the app; the download is checked before it installs\n• App icon follows the light / dark theme\n• Portrait and landscape layouts checked on every screen\n• Tactical Suite: new BD MIL WX icon\n• Faster, smoother, bug fixes\n\nIMPORTANT (one time only): this version is signed with a new key. If the update will not install, uninstall the old version first, then install this one. Updates after this install normally.",
-  "sha256": "cbfec2dc801e2b554e21fe17b62e80aae6a9c2d12ff877aa432d322e70ccf1d8"
+  "versionCode": 13,
+  "versionName": "1.0.12",
+  "apkUrl": "https://github.com/zyeemzia/bdmilwx-distr/releases/download/v1.0.12/bdmw.apk",
+  "changeLog": "BD MIL WX 1.0.12\n\n• NEW Night Vision: live light level (moon, twilight, cloud), NVG and thermal verdicts, best NVG window tonight\n• NEW Rain rate in mm/h (Light / Moderate / Heavy / Violent) and a 2-hour rain nowcast\n• NEW 7-day forecast card with a 24-hour chart, in light and dark mode\n• Widgets: 24-hour chart, 5-day row and week headline; they redraw right after an update\n• Places abroad: hours, sun, moon and dates now in the place's own local time\n• Heavy-rain alert now uses the rain rate\n• Faster, smoother, bug fixes",
+  "sha256": "730cf17546da9f9f3059c6577b6705361434a7a5fa34f39ba955d8fc60ad5c7c"
 }
